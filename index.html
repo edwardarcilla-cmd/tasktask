@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Head Teacher Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🏫 Head Teacher Planner</h1>
+  <p>Monthly • Weekly • Daily Task Manager</p>
+</header>
+
+<nav>
+  <button onclick="showTab('monthly')">📅 Monthly</button>
+  <button onclick="showTab('weekly')">📆 Weekly</button>
+  <button onclick="showTab('daily')">📝 Daily</button>
+  <button onclick="showTab('resources')">📎 Resources</button>
+</nav>
+
+<main>
+
+<!-- MONTHLY -->
+<section id="monthly" class="tab active">
+  <h2>Monthly Tasks</h2>
+  <input id="monthlyInput" placeholder="Add monthly task">
+  <button onclick="addTask('monthly')">Add</button>
+  <ul id="monthlyList"></ul>
+</section>
+
+<!-- WEEKLY -->
+<section id="weekly" class="tab">
+  <h2>Weekly Tasks</h2>
+  <input id="weeklyInput" placeholder="Add weekly task">
+  <button onclick="addTask('weekly')">Add</button>
+  <ul id="weeklyList"></ul>
+</section>
+
+<!-- DAILY -->
+<section id="daily" class="tab">
+  <h2>Daily Tasks</h2>
+  <input id="dailyInput" placeholder="Add daily task">
+  <button onclick="addTask('daily')">Add</button>
+  <ul id="dailyList"></ul>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources" class="tab">
+  <h2>Links / PDF Resources</h2>
+  <input id="linkTitle" placeholder="Title">
+  <input id="linkURL" placeholder="https://...">
+  <button onclick="addLink()">Add Link</button>
+
+  <ul id="resourceList"></ul>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
